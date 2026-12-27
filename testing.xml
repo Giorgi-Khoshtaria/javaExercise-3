@@ -1,0 +1,13 @@
+<suite name="My Suite">
+    <test name="Smoke and Regression Tests">
+        <groups>
+            <run>
+                <include name="Smoke"/>
+                <include name="Regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="org.example.AppTest"/>
+        </classes>
+    </test>
+</suite>
