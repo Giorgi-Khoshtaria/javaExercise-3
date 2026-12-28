@@ -16,8 +16,6 @@ public class DriverManager {
 
 
   public static WebDriver getDriver() {
-
-
     if (driver == null) {
       driver = createDriver();
 

@@ -1,13 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="My Suite">
-    <test name="Smoke and Regression Tests">
-        <groups>
-            <run>
-                <include name="Smoke"/>
-                <include name="Regression"/>
-            </run>
-        </groups>
+    <test name="login tests">
         <classes>
-            <class name="org.example.AppTest"/>
+            <class name="org.example.tests.LoginTest"/>
         </classes>
     </test>
 </suite>
